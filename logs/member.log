@@ -1,0 +1,66 @@
+2026-09-02 21:44:25,261 - root - ERROR - customer saved error Error binding parameter 7: type 'Status' is not supported
+2026-09-02 22:02:04,766 - root - ERROR - member saved error Member_DA.save() missing 1 required positional argument: 'gender'
+2026-09-02 22:04:30,214 - root - ERROR - member saved error 'Member' object has no attribute 'Gender'
+2026-09-02 22:06:30,135 - root - ERROR - member saved error 'Member' object has no attribute 'Gender'
+2026-09-02 22:12:05,630 - root - ERROR - member saved error Error binding parameter 6: type 'Gender' is not supported
+2026-09-02 22:13:42,294 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-02 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 13:07:24,179 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:16:29,575 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:16:53,515 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:16:55,524 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:17:32,862 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:17:32,866 - root - INFO - MEMBER ID : None  , name : hooman , family : marandi ,  date : 2026-09-04 , phone : 09122222222 , age : 19 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:18:13,569 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:18:31,692 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:21:03,881 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:21:03,884 - root - INFO - MEMBER ID : None  , name : hooman , family : marandi ,  date : 2026-09-04 , phone : 09122222222 , age : 19 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:21:09,183 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:25:05,623 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 15:25:05,623 - root - ERROR - member saved error you are under 18
+2026-09-04 16:23:00,597 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:23:03,723 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:23:06,583 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:23:13,152 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:32:35,735 - root - ERROR - member saved error no such table: members
+2026-09-04 16:32:46,478 - root - ERROR - member saved error no such table: members
+2026-09-04 16:34:47,741 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:35:32,939 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:44:27,482 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:48:08,028 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:49:03,463 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:49:32,916 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:51:04,480 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 16:53:40,763 - root - INFO - MEMBER ID : None  , name : asghar , family : sirtapiyaz ,  date : 2026-09-04 , phone : 09999960060 , age : 85 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 17:20:53,783 - root - ERROR - member update error Member_BL.update() missing 1 required positional argument: 'member'
+2026-09-04 17:22:20,076 - root - ERROR - member update error Member_BL.update() missing 1 required positional argument: 'member'
+2026-09-04 17:27:43,644 - root - ERROR - member update error Member_DA.update() missing 1 required positional argument: 'member_id'
+2026-09-04 17:29:23,422 - root - ERROR - member update error Member_DA.update() missing 1 required positional argument: 'member'
+2026-09-04 17:29:50,232 - root - ERROR - member update error Member_DA.update() missing 1 required positional argument: 'member'
+2026-09-04 17:31:29,797 - root - ERROR - member update error Member_BL.update() missing 1 required positional argument: 'member_id'
+2026-09-04 17:31:47,410 - root - ERROR - member update error Member_BL.update() missing 1 required positional argument: 'member_id'
+2026-09-04 17:32:20,222 - root - ERROR - member update error near "=": syntax error
+2026-09-04 17:34:08,697 - root - INFO - MEMBER ID : 25  , name : bardiyakos khah , family : naderi ,  date : 2026-09-04 , phone : 065656665665 , age : 69 , gender : Gender.MALE , status : Status.ENABLE , gender = Gender.MALE , status = Status.ENABLE  saved
+2026-09-04 17:36:43,208 - root - INFO - 25 deleted
+2026-09-04 17:40:22,876 - root - ERROR - member find_all error near "ORDER": syntax error
+2026-09-04 17:40:22,876 - root - ERROR - member lock_member error no such column: DISABLED
+2026-09-04 17:40:36,920 - root - ERROR - member lock_member error no such column: DISABLED
+2026-09-04 17:41:09,541 - root - INFO - 25 deleted
+2026-09-04 17:53:25,189 - root - INFO - successfully get member by id 2 : (2, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال')
+2026-09-04 17:54:44,432 - root - INFO - successfully get member by id 2 : (2, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال')
+2026-09-04 17:56:32,935 - root - INFO - successfully get member by name_and_family asghar_sirtapiyaz : [(1, 'asghar', 'sirtapiyaz', '2026-09-02', '09999960060', 85, 'مرد', 'فعال'), (2, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (3, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (4, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (5, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (6, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (8, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (9, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (10, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (12, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (13, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'مرد', 'فعال'), (14, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (15, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (16, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (17, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (18, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (19, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (20, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (21, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (22, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (23, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE'), (24, 'asghar', 'sirtapiyaz', '2026-09-04', '09999960060', 85, 'MALE', 'ENABLE')]
+2026-09-04 17:56:41,877 - root - ERROR - member find_all error near "ORDER": syntax error
+2026-09-04 17:57:23,382 - root - INFO - successfully find all members
+2026-09-04 17:57:33,105 - root - ERROR - member lock_member error no such column: DISABLED
+2026-09-04 17:59:59,825 - root - INFO - 4 lock_member success : 4
+2026-09-04 18:04:09,448 - root - INFO - 4 unlock_member success : 4
+2026-09-04 18:04:09,448 - root - ERROR - member unlock_member error Cannot operate on a closed database.
+2026-09-04 18:04:25,807 - root - INFO - 4 unlock_member success : 4
+2026-09-04 18:04:42,478 - root - INFO - 1 unlock_member success : 1
+2026-09-04 18:05:21,689 - root - INFO - 1 VIP_member success : 1
+2026-09-10 15:24:50,824 - root - INFO - 1 VIP_member success : 1
+2026-09-11 16:29:12,551 - root - INFO - successfully find all members
+2026-10-30 19:08:46,984 - root - ERROR - member saved error 'Member' object has no attribute 'age'
+2026-10-30 19:09:10,349 - root - ERROR - member saved error 'Member' object has no attribute 'age'
+2026-10-30 19:09:23,234 - root - ERROR - member saved error 'Member' object has no attribute 'age'
+2026-10-30 19:09:36,207 - root - ERROR - member saved error 'Member' object has no attribute 'age'
+2026-10-30 19:15:49,762 - root - ERROR - member saved error 'Member' object has no attribute 'age'
